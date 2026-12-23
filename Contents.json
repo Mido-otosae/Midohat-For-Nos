@@ -5,17 +5,20 @@
 			"Main" : {
 				"Hash" : "6ab3c78d41f6e66fa02cd79adf178aae",
 				"Address" : "6xkFuWE3b_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Flip" : {
 				"Hash" : "85e5e97580a3a09a837a6f4d9842e4d8",
 				"Address" : "6xkFuWE3b_Flip.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "bbdbdb1027061c758e4f903bcc14dd42",
 				"Address" : "6xkFuWE3b_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -34,22 +37,26 @@
 			"Main" : {
 				"Hash" : "038487ab1e0a5b72622bc97f1a0cef6d",
 				"Address" : "ZBKlauMz_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "84c781d0ac959f91a87300f4f879a319",
 				"Address" : "ZBKlauMz_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ClimbFlip" : {
 				"Hash" : "84c781d0ac959f91a87300f4f879a319",
 				"Address" : "ZBKlauMz_ClimbFlip.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ClimbDown" : {
 				"Hash" : "84c781d0ac959f91a87300f4f879a319",
 				"Address" : "ZBKlauMz_ClimbDown.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -68,22 +75,26 @@
 			"Main" : {
 				"Hash" : "5a6af3a3463c1f4d3d0c3325bdee4738",
 				"Address" : "TqGmemry_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "d9f5d98e5e3c67cc0b1383b86ea461f1",
 				"Address" : "TqGmemry_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ClimbFlip" : {
 				"Hash" : "d9f5d98e5e3c67cc0b1383b86ea461f1",
 				"Address" : "TqGmemry_ClimbFlip.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ClimbDown" : {
 				"Hash" : "d9f5d98e5e3c67cc0b1383b86ea461f1",
 				"Address" : "TqGmemry_ClimbDown.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : True,
 			"Adaptive" : False,
@@ -102,12 +113,14 @@
 			"Main" : {
 				"Hash" : "2014fcdbcc5368e96838cb4bebef53ba",
 				"Address" : "U4WvV9zrc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "a89bb1ac0f8db5fd1d0843c26acd8cb1",
 				"Address" : "U4WvV9zrc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -126,12 +139,14 @@
 			"Main" : {
 				"Hash" : "c62ef4f3391a0a2beeb55d1d50c46425",
 				"Address" : "Hciu8C3G_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "f2239af9a2b83560dff76442573c1ee8",
 				"Address" : "Hciu8C3G_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -150,22 +165,26 @@
 			"Main" : {
 				"Hash" : "62322c7b55b95fb424946bab851248f3",
 				"Address" : "qiFPyLK_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "c5f7f49404e31366f5405c1485b9aa10",
 				"Address" : "qiFPyLK_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"EnterVent" : {
 				"Hash" : "c5f7f49404e31366f5405c1485b9aa10",
 				"Address" : "qiFPyLK_EnterVent.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ExitVent" : {
 				"Hash" : "c5f7f49404e31366f5405c1485b9aa10",
 				"Address" : "qiFPyLK_ExitVent.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -184,22 +203,26 @@
 			"Main" : {
 				"Hash" : "f3f58115f165521debdf2b7c1f8df1d3",
 				"Address" : "1BeSO5xM_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "2a4771b8151fa24d240085b02abde292",
 				"Address" : "1BeSO5xM_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"EnterVent" : {
 				"Hash" : "2a4771b8151fa24d240085b02abde292",
 				"Address" : "1BeSO5xM_EnterVent.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ExitVent" : {
 				"Hash" : "2a4771b8151fa24d240085b02abde292",
 				"Address" : "1BeSO5xM_ExitVent.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -218,12 +241,14 @@
 			"Main" : {
 				"Hash" : "7873e1f3afe8b71fbcdebbe368eef6d5",
 				"Address" : "9dznCP2pc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "66773cb83051e41c982f60fe1f2ad067",
 				"Address" : "9dznCP2pc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -242,12 +267,14 @@
 			"Main" : {
 				"Hash" : "0658896ebb2735f4f5b904f938ca3e38",
 				"Address" : "qc4uAVJrc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "6b03505be39220978b266f66bf7b6bca",
 				"Address" : "qc4uAVJrc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -266,12 +293,14 @@
 			"Main" : {
 				"Hash" : "16da2b7c50511faa1acad93fd49d8431",
 				"Address" : "RIGbhWmJb_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "77eb451922b39d3bb565ac530595b88c",
 				"Address" : "RIGbhWmJb_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -290,17 +319,20 @@
 			"Main" : {
 				"Hash" : "2124a25aafc19dde806fc26dc6c04c6a",
 				"Address" : "emo1vVEvb_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Flip" : {
 				"Hash" : "b8a188a003c59db2e3c793e64cb083e8",
 				"Address" : "emo1vVEvb_Flip.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "993bd6687650b285d03678f1f7d91c73",
 				"Address" : "emo1vVEvb_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -319,12 +351,14 @@
 			"Main" : {
 				"Hash" : "73820c4c6b1a034766fc3ef4da1ad4f3",
 				"Address" : "VXa4E1Ggb_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "7c55c495fa5dc3ea55e8ad84522c1963",
 				"Address" : "VXa4E1Ggb_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -343,12 +377,14 @@
 			"Main" : {
 				"Hash" : "72cb47a0c5ba1eb04d2fe677076cd171",
 				"Address" : "PYWIA4lxc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "99c5a3825a2397e830147accc6195959",
 				"Address" : "PYWIA4lxc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -367,12 +403,14 @@
 			"Main" : {
 				"Hash" : "134bb3cd6615a40f77253ff6ac0debff",
 				"Address" : "Bu8GgLsVb_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "e766145d7f570b62a22950483a63b17d",
 				"Address" : "Bu8GgLsVb_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -391,12 +429,14 @@
 			"Main" : {
 				"Hash" : "070e3ae2258cbf3c3ad1094017e2c982",
 				"Address" : "OQ0Q5i9w_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "2c4ad3b6376c6dd6a2c0f86b8c470f2b",
 				"Address" : "OQ0Q5i9w_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -415,12 +455,14 @@
 			"Main" : {
 				"Hash" : "9c8308fbb5ec9b10eaec84bb34dfae68",
 				"Address" : "sLazd0H3b_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "11b93b98d181e3d2b5e058377b8de233",
 				"Address" : "sLazd0H3b_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -439,17 +481,20 @@
 			"Main" : {
 				"Hash" : "31472d2b71ca41893aaf88544f1d276f",
 				"Address" : "ZUk3liSV_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Flip" : {
 				"Hash" : "682ddc2c296c1d84ab70969646b52895",
 				"Address" : "ZUk3liSV_Flip.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "e9095c81ee166ff591330a3f41bf9e3d",
 				"Address" : "ZUk3liSV_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -468,12 +513,14 @@
 			"Main" : {
 				"Hash" : "85ccd2495c60100652532165b9c7b4cd",
 				"Address" : "tdbSbKndc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "11b93b98d181e3d2b5e058377b8de233",
 				"Address" : "tdbSbKndc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -492,12 +539,14 @@
 			"Main" : {
 				"Hash" : "6aa2c9209d4fb77c57effccdc4618da5",
 				"Address" : "Ay7GQZ23_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "a34f69f94aa4a4bc3de72e9ba373aa6a",
 				"Address" : "Ay7GQZ23_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -516,12 +565,14 @@
 			"Main" : {
 				"Hash" : "8a029d91e22c86094720ce24764b7849",
 				"Address" : "4QXvGrylc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "94d820997ff5a214d1eb3404f8e64c71",
 				"Address" : "4QXvGrylc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -540,12 +591,14 @@
 			"Main" : {
 				"Hash" : "7ac7dad3da32a3655470fe2d95cd134e",
 				"Address" : "bcUklHdcb_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "94d820997ff5a214d1eb3404f8e64c71",
 				"Address" : "bcUklHdcb_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -564,12 +617,14 @@
 			"Main" : {
 				"Hash" : "2a63294db17893e01cadc2a43f2dbb81",
 				"Address" : "FuK9a9Itc_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "94d820997ff5a214d1eb3404f8e64c71",
 				"Address" : "FuK9a9Itc_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : False,
@@ -588,12 +643,14 @@
 			"Main" : {
 				"Hash" : "a0b8b78ebda5c1a91d3704bd3659dde7",
 				"Address" : "abiew2Uob_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "660d1242a37c265d78d3db500a7be8b2",
 				"Address" : "abiew2Uob_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -612,12 +669,14 @@
 			"Main" : {
 				"Hash" : "8c7ae10823af5bd8cf8d2d1a57e35c4a",
 				"Address" : "bbiew2Uob_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "b053bd097b69d84328c1f2b81535df08",
 				"Address" : "bbiew2Uob_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -636,27 +695,32 @@
 			"Main" : {
 				"Hash" : "f084f70a585c4b326b16ed88c199e324",
 				"Address" : "U6UUd4tob_Main.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Move" : {
 				"Hash" : "627773ef53c50af100de64a7f33cd2f0",
 				"Address" : "U6UUd4tob_Move.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Climb" : {
 				"Hash" : "627773ef53c50af100de64a7f33cd2f0",
 				"Address" : "U6UUd4tob_Climb.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"EnterVent" : {
 				"Hash" : "627773ef53c50af100de64a7f33cd2f0",
 				"Address" : "U6UUd4tob_EnterVent.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"ExitVent" : {
 				"Hash" : "627773ef53c50af100de64a7f33cd2f0",
 				"Address" : "U6UUd4tob_ExitVent.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"Bounce" : False,
 			"Adaptive" : True,
@@ -665,6 +729,82 @@
 			"SeekerCostume" : True,
 			"LongNeckCostume" : True,
 			"Name" : "こんなところにギフトが",
+			"Author" : "みどんぐあす",
+			"Package" : "3",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "f4fcbeebd29bde326536e4b1a3d63fae",
+				"Address" : "1V6q2OOzb_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Move" : {
+				"Hash" : "1895ad3f9da513c7b1bd0c362fb8274f",
+				"Address" : "1V6q2OOzb_Move.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "1e3f0a7d3fdb072c98bc050ff47d1dd8",
+				"Address" : "1V6q2OOzb_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"EnterVent" : {
+				"Hash" : "1895ad3f9da513c7b1bd0c362fb8274f",
+				"Address" : "1V6q2OOzb_EnterVent.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : True,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "某アクション俳優にあこがれて\(P\)",
+			"Author" : "みどんぐあす",
+			"Package" : "3",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "f4fcbeebd29bde326536e4b1a3d63fae",
+				"Address" : "nJTKvYJqb_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Move" : {
+				"Hash" : "1895ad3f9da513c7b1bd0c362fb8274f",
+				"Address" : "nJTKvYJqb_Move.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "1e3f0a7d3fdb072c98bc050ff47d1dd8",
+				"Address" : "nJTKvYJqb_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"EnterVent" : {
+				"Hash" : "1895ad3f9da513c7b1bd0c362fb8274f",
+				"Address" : "nJTKvYJqb_EnterVent.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "某アクション俳優にあこがれて（R）",
 			"Author" : "みどんぐあす",
 			"Package" : "3",
 			"IsUnlockable" : False,
@@ -679,10 +819,26 @@
 			"Plate" : {
 				"Hash" : "d1ade8f6e2955788c10801ec8e90a7ee",
 				"Address" : "VevTgR5I_Plate.png",
-				"ExIsFront" : False
+				"ExIsFront" : False,
+				"AnimSync" : 0
 			},
 			"AdaptiveInFront" : True,
 			"Name" : "みどプレート",
+			"Author" : "みどんぐあす",
+			"Package" : "3",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Plate" : {
+				"Hash" : "8d57f0b8d83e54c32e14def5c9d52c40",
+				"Address" : "Eqjn0uMo_Plate.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "葵誠歩ネームプレート",
 			"Author" : "みどんぐあす",
 			"Package" : "3",
 			"IsUnlockable" : False,
