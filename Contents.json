@@ -64,7 +64,7 @@
 			"IsSkinny" : False,
 			"SeekerCostume" : True,
 			"LongNeckCostume" : True,
-			"Name" : "葵誠歩hat",
+			"Name" : "葵誠歩hat\(旧\)",
 			"Author" : "みどんぐあす",
 			"Package" : "3",
 			"IsUnlockable" : False,
@@ -810,9 +810,91 @@
 			"IsUnlockable" : False,
 			"FPS" : 1,
 			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "03a48604c3d0c5b48586005118bee059",
+				"Address" : "B4ZgPp0K_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "7fdfdae580b6a8fa4545c56d8973641f",
+				"Address" : "B4ZgPp0K_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "葵誠歩（新頭）ハット版",
+			"Author" : "みどんぐあす",
+			"Package" : "3",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		},
+		{
+			"Main" : {
+				"Hash" : "f496e68ed5a9784087126fa1d0f20635",
+				"Address" : "TcLV4s7vc_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "1b7eb80514b83fed96fc8092bef95c09",
+				"Address" : "TcLV4s7vc_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Bounce" : False,
+			"Adaptive" : False,
+			"HideHands" : False,
+			"IsSkinny" : False,
+			"SeekerCostume" : True,
+			"LongNeckCostume" : True,
+			"Name" : "葵誠歩（新・コート）",
+			"Author" : "みどんぐあす",
+			"Package" : "3",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
 		}
 	],
 	"Visors" : [
+		{
+			"Main" : {
+				"Hash" : "03a48604c3d0c5b48586005118bee059",
+				"Address" : "Zthe3wMj_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Climb" : {
+				"Hash" : "7fdfdae580b6a8fa4545c56d8973641f",
+				"Address" : "Zthe3wMj_Climb.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"ClimbDown" : {
+				"Hash" : "66506215d4ee6689b252f8072a00cc0e",
+				"Address" : "Zthe3wMj_ClimbDown.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Adaptive" : False,
+			"BehindHat" : False,
+			"BackmostBack" : False,
+			"Fixed" : False,
+			"Name" : "葵誠歩（新頭）バイザー版",
+			"Author" : "みどんぐあす",
+			"Package" : "3",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		}
 	],
 	"Nameplates" : [
 		{
